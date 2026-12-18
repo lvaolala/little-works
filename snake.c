@@ -286,8 +286,6 @@ int ShowStartMenu(void)//¿ªÊ¼²Ëµ¥
 {
     int menuIndex = DIFF_NORMAL;
     int confirmed = 0;
-
-    SetConsoleSize();
     HideCursor();
 
     while (!confirmed)
@@ -503,10 +501,6 @@ int main(void)
         wprintf(L"loss\n");
         return 1;
     }
-
-    if (!ShowStartMenu())
-        return 0;
-
 
     for(;;)
     {
